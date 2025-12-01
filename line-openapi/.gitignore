@@ -1,0 +1,7 @@
+/generated/*/target/
+/tmp/
+/node_modules/
+.idea
+
+
+node_modules
